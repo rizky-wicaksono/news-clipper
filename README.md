@@ -1,6 +1,6 @@
 # Clipo (News Clipper)
 
-Clipo is the new name of News Clipper: the tool names now end in "o", after Wicaksono. The address stays the same, and the app files keep their "News Clipper" names.
+Clipo is the new name of News Clipper: the tool names now end in "o", after Wicaksono. The address stays the same, and the file and folder names stay "News Clipper".
 
 Same-size screenshots of news articles from a list of links, plus a CSV clipping list.
 Runs on your own Mac with Google Chrome. No AI, no account, nothing is uploaded anywhere.
@@ -11,13 +11,13 @@ Built by [Rizky Wicaksono](https://rizky-wicaksono.github.io) as part of a publi
 
 Part of the **[PR Engineer Toolkit](https://github.com/rizky-wicaksono/pr-engineer-tools)**: small, free tools for the repetitive parts of public relations work.
 
-![News Clipper screenshot](docs/screenshot.png)
+![Clipo (News Clipper) screenshot](docs/screenshot.png)
 
 ## The PR problem it solves
 
 Clipping reports are a weekly chore in PR: open every article, take a screenshot, crop it, rename it, paste it into a deck, and type the outlet, date and link into a spreadsheet. Every outlet has a different layout, ads and pop-ups, so the screenshots never match.
 
-News Clipper takes a list of links and does the repetitive part: one same-size image per article (outlet logo, headline, main photo and caption), filed by date, plus a CSV clipping list you can paste into your report.
+Clipo takes a list of links and does the repetitive part: one same-size image per article (outlet logo, headline, main photo and caption), filed by date, plus a CSV clipping list you can paste into your report.
 
 ![Example clipping](docs/example-clip.png)
 
