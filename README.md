@@ -1,4 +1,6 @@
-# News Clipper
+# Clipo (News Clipper)
+
+Clipo is the new name of News Clipper: the tool names now end in "o", after Wicaksono. The address stays the same, and the app files keep their "News Clipper" names.
 
 Same-size screenshots of news articles from a list of links, plus a CSV clipping list.
 Runs on your own Mac with Google Chrome. No AI, no account, nothing is uploaded anywhere.
